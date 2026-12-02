@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the associated manuscript SEGAN-D-26-02403. The authors must replace the collective project entry with their approved author list and add a DOI only when issued."
+message: "If you use this software, please cite the associated journal article below."
 title: "FCUC-SODE-ML-LaPalma: frozen-coefficient frequency-constrained unit commitment"
 type: software
 authors:
@@ -14,3 +14,25 @@ keywords:
   - La Palma
   - GAMS
   - reproducibility
+preferred-citation:
+  type: article
+  title: "Frequency-constrained unit commitment in power systems using machine learning surrogates"
+  authors:
+    - family-names: "Olasoji"
+      given-names: "A. O."
+    - family-names: "Oyedokun"
+      given-names: "D. T. O."
+    - family-names: "Rajabdorri"
+      given-names: "M."
+    - family-names: "Sierra-Aguilar"
+      given-names: "J. E."
+    - family-names: "Okafor"
+      given-names: "Ch. E."
+    - family-names: "Mditshwa"
+      given-names: "M."
+    - family-names: "Folly"
+      given-names: "K. A."
+  journal: "Sustainable Energy, Grids and Networks"
+  year: 2026
+  doi: "10.1016/j.segan.2026.102632"
+  url: "https://www.sciencedirect.com/science/article/pii/S235246772600514X"
