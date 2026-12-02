@@ -1,8 +1,8 @@
-# Frequency-constrained unit commitment using machine learning surrogates
+# Frequency-constrained unit commitment in power systems using machine learning surrogates
 
 ## La Palma — SODE-ML FCUC repository using La Palma
 
-Software companion to manuscript **SEGAN-D-26-02403**, *Frequency-constrained unit commitment using machine learning surrogates*.
+Software companion to manuscript **SEGAN-D-26-02403**, *Frequency-constrained unit commitment in power systems using machine learning surrogates*.
 
 **Start with the supplied coefficients. Do not retrain a model before running the example.**
 
@@ -60,7 +60,9 @@ The GAMS files follow an explicit data → variables → equations → solve →
 
 ### Citation, licensing and acknowledgements
 
-Use `CITATION.cff` as the software metadata record; replace the collective project author entry with the author-approved list and add a DOI only when one exists. No manuscript acceptance/publication DOI is invented.
+**Journal article (pre-proof):** A. O. Olasoji et al., *Frequency-constrained unit commitment in power systems using machine learning surrogates*, Sustainable Energy, Grids and Networks. [Read on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S235246772600514X) · [DOI: 10.1016/j.segan.2026.102632](https://doi.org/10.1016/j.segan.2026.102632).
+
+Use `CITATION.cff` for software metadata and the preferred article citation.
 
 
 
